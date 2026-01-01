@@ -65,7 +65,7 @@ function computeLCS(oldLines: string[], newLines: string[]): number[][] {
       
       // Check if we've reached the end
       if (x >= n && y >= m) {
-        return backtrack(trace, oldLines, newLines, d);
+        return backtrack(trace, oldLines, newLines);
       }
     }
   }
